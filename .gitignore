@@ -1,0 +1,45 @@
+# --- Google API Credentials & Auth ---
+credentials.json
+token.json
+
+# --- Backup Output ---
+Backup_Classroom/
+backup_log.txt
+failed_downloads.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+.env/
+
+# --- IDE & Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Environment Variables ---
+.env.local
+.env.*.local
